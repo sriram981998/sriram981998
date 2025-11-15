@@ -7,7 +7,7 @@ My focus is practical automation: writing testable scripts, robust error handlin
 ## 🧠 About Me
 
 - 💼 Currently working as a **Senior Software Engineer**
-- ⚙️ Skilled in **Python**, **Django**, **FastAPI**, **PostgreSQL**, **Docker**, **AWS**, and **Kubernetes**
+- ⚙️ Skilled in **Python**, **Django**, **FastAPI**, **PostgreSQL**, **Docker** and **Kubernetes**
 - 🌱 Exploring **System Design** and **Distributed Systems**
 - 📍 Based in Bangalore, India
 - 💬 I love discussing microservices, system architecture, and software design patterns
@@ -27,7 +27,7 @@ My focus is practical automation: writing testable scripts, robust error handlin
 ## 🛠️ Tech Stack
 
 **Backend:**
-- Node.js • Express • Python • Django • FastAPI
+- Express • Python • Django • FastAPI
 - REST APIs • GraphQL • Authentication & Authorization
 
 **Databases:**
@@ -42,11 +42,22 @@ My focus is practical automation: writing testable scripts, robust error handlin
 
 ## 📚 Notable Projects
 
-### E-Commerce Platform
-**Stack:** React, Node.js, PostgreSQL, Stripe API
-- Full-stack e-commerce platform with user authentication and payment integration
-- Responsive design with 98% Lighthouse score
-- [View Repository](https://github.com/sriram981998/ecommerce-platform)
+### Migrating Projects Between Applications
+**Stack:** RestAPI calls, Powershell, MSSQL
+- Developed PowerShell scripts to extract and transform data from legacy systems via REST API calls.
+- Designed and executed bulk data migration pipelines into MSSQL, ensuring transactional integrity and minimal downtime.
+- Implemented comprehensive logging and error‑handling mechanisms to track migration progress and troubleshoot issues.
+- **⚡ Automated the migration workflow with scheduled tasks and CI/CD pipelines, reducing manual effort by over 80% with 90% success rate.**
+- Conducted post‑migration validation and performance tuning, achieving a 90% improvement in query response times.
+
+### Orchestrator for automation scripts
+**Stack:** Powershell, MSSQL, HTML
+- Designed and implemented a centralized orchestrator that schedules, executes, and monitors PowerShell automation scripts across Windows servers.
+- Integrated a lightweight HTML dashboard for real‑time status visualization, log access, and manual trigger of jobs.
+- Utilized MSSQL for persisting job metadata, execution history, and error logs, enabling robust reporting and audit trails.
+- Implemented retry logic, concurrency controls, and alerting via email/SMS for failed or long‑running tasks.
+- **⚡ Automated routine maintenance tasks such as user provisioning, data cleanup, and system health checks, reducing manual effort by ~98%.**
+- Provided extensible plug‑in architecture allowing new scripts to be added without code changes, fostering rapid automation development.
 
 ### Resume Website
 **Stack:** HTML5, CSS3, JavaScript
